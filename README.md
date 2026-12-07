@@ -1,5 +1,5 @@
 # Feasibility-Copilot-Demo
-Submission to the UCT Claude Buildathon Showcase, December 2026.**
+Submission to the UCT Claude Buildathon Showcase, December 2026.
 Category: Climate and Sustainability.
 The Feasibility Copilot screens an infrastructure project summary against six lender checkpoints in minutes, and every point it marks as covered must quote the source text. Plain code then checks that the quote really exists.
 
